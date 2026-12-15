@@ -5,5 +5,19 @@ edit_uri: edit/main/docs/
 docs_dir: docs
 nav:
   - Inicio: index.md
+  - Resumen ejecutivo: resumen-ejecutivo.md
+  - Propuesta de valor: propuesta-de-valor.md
+  - Producto: producto.md
+  - Demo de identidad operativa: demo-identidad-operativa.md
+  - Arquitectura: arquitectura.md
+  - Relación con Holos Core: holos-core.md
+  - Estado y roadmap: estado-y-roadmap.md
+  - Referencia:
+    - Runbook de demo y evento: demo-experience-runbook.md
+    - Guía del presentador: event-presenter-guide.md
+    - Matriz de controles de seguridad: security-control-matrix.md
+    - Metodología de escenarios: scenario-methodology.md
+    - Puertas de publicación: publication-gates.md
+    - Guía de marca: brand/brand-guidelines.md
 plugins:
   - techdocs-core
